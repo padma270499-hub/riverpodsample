@@ -19,10 +19,3 @@ class Dog1 extends Animal1 {
 class Animalsedtg434wes {
   void sound() => print("Animal sound");
 }
-
-class sdawesgd extends Animalsedtg434wes {
-  @override
-  void sound() {
-    print("Dog barks");
-  }
-}
