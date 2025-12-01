@@ -1,0 +1,111 @@
+{
+  // ==========================================
+  //            GENERAL EDITOR SETTINGS
+  // ==========================================
+  "editor.formatOnSave": true,
+  "editor.formatOnType": true,
+  "editor.codeActionsOnSave": {
+    "source.organizeImports": "always",
+    "source.fixAll": "always"
+  },
+  "editor.defaultFormatter": "Dart-Code.dart-code",
+  "editor.inlineSuggest.enabled": true,
+  "editor.linkedEditing": true,
+  "editor.suggest.snippetsPreventQuickSuggestions": false,
+  "editor.suggest.showWords": true,
+  "editor.guides.bracketPairs": true,
+  "editor.unicodeHighlight.ambiguousCharacters": false,
+  "editor.smoothScrolling": true,
+  "editor.tabSize": 2,
+  "editor.wordWrap": "on",
+  // ==========================================
+  //              FLUTTER / DART
+  // ==========================================
+  // "dart.flutterSdkPath": "/Users/natarajan/Documents/flutter 3.35.0/bin",   // Optional: set custom SDK path
+  // "dart.sdkPath": "",
+  "dart.showIgnoreQuickFixes": true,
+  "dart.lineLength": 100,
+  // Auto-import & cleanup
+  "dart.imports.sort": "asc",
+  "dart.imports.sortNatural": true,
+  // Code tooling
+  "dart.completeFunctionCalls": true,
+  "dart.enableSnippets": true,
+  // Analyzer performance tuning
+  "dart.analysisServerFolding": true,
+  "dart.analysisExcludedFolders": [
+    "build/",
+    ".dart_tool/",
+    ".fvm/"
+  ],
+  // Better UI for widget trees
+  "dart.previewFlutterUiGuides": true,
+  "dart.previewFlutterUiGuidesCustomTracking": true,
+  // Debugging improvements
+  "dart.debugSdkLibraries": false,
+  "dart.debugExternalPackageLibraries": false,
+  "dart.vmAdditionalArgs": [
+    "--enable-asserts"
+  ],
+  // Flutter hot reload
+  "dart.flutterHotReloadOnSave": "all",
+  // ==========================================
+  //                 DEVICES
+  // ==========================================
+  "flutter.deviceId": "chrome", // change as needed
+  // "dart.flutterRunAdditionalArgs": [
+  //   "--no-sound-null-safety"
+  // ],
+  // ==========================================
+  //                  TERMINAL
+  // ==========================================
+  "terminal.integrated.defaultProfile.windows": "PowerShell",
+  "terminal.integrated.defaultProfile.linux": "bash",
+  "terminal.integrated.defaultProfile.osx": "zsh",
+  "terminal.integrated.scrollback": 10000,
+  // ==========================================
+  //              WORKSPACE MANAGEMENT
+  // ==========================================
+  "files.autoSave": "afterDelay",
+  "files.autoSaveDelay": 1200,
+  "files.watcherExclude": {
+    "**/.dart_tool/**": true,
+    "**/build/**": true,
+    "**/.fvm/**": true
+  },
+  "files.exclude": {
+    "**/.dart_tool": true,
+    "**/.idea": true,
+    "**/.gradle": true,
+    "**/ios/Pods": true,
+    "**/android/.gradle": true,
+    "**/build": true
+  },
+  // ==========================================
+  //               UI / PRODUCTIVITY
+  // ==========================================
+  "explorer.compactFolders": false,
+  "workbench.colorTheme": "Default Dark Modern",
+  "workbench.editor.enablePreview": false,
+  "workbench.startupEditor": "none",
+  "workbench.tree.indent": 14,
+  // Better error visibility
+  "errorLens.enabled": true,
+  "errorLens.fontStyleItalic": false,
+  "errorLens.onSaveTimeout": 50,
+  // ==========================================
+  //              EXTENSION SETTINGS
+  // ==========================================
+  "dart.flutterCreateAndroidLanguage": "kotlin",
+  "dart.flutterCreateIOSLanguage": "swift",
+  "yaml.format.enable": true,
+  "yaml.schemas": {
+    "pubspec.yaml": "https://json.schemastore.org/pubspec"
+  },
+  // ==========================================
+  //               GIT INTEGRATION
+  // ==========================================
+  "git.autofetch": true,
+  "git.confirmSync": false,
+  "git.enableSmartCommit": true
+}
